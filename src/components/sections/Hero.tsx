@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowDown, Download, FolderGit2, Mail } from 'lucide-react';
+import { ArrowDown, FolderGit2, Mail } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { SiGmail } from 'react-icons/si';
 import TypingText from '@/components/TypingText';
@@ -78,9 +78,6 @@ export default function Hero() {
           >
             <a href="#projects" className="gradient-btn">
               <FolderGit2 size={18} /> View Projects
-            </a>
-            <a href={contact.resume} download className="ghost-btn">
-              <Download size={18} /> Download Resume
             </a>
             <a href="#contact" className="ghost-btn">
               <Mail size={18} /> Contact Me
